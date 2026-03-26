@@ -10,6 +10,7 @@ public class genericClass {
         System.out.println(stringGeneric.getValue());
         System.out.println("2. ===Apelez functia printTwice===");
         printTwice(stringGeneric.getValue());
+        printTwice(stringGeneric.getValue());
     }
 
     static class Generic<T> {
@@ -37,5 +38,6 @@ public class genericClass {
         System.out.println(value);
         System.out.println(value);
     }
+
 }
 
