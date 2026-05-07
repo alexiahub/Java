@@ -1,0 +1,13 @@
+REFLECTION
+- concept puternic, dar nu e fol
+- Spring - Dependency Injection
+         - IoC (inversion of control)
+
+- anotari @Info, @Data (face setteri si getteri)...
+- Constructor<?>[] constructors -> o lista de constructori ai clasei
+- la fel si Method[] methods
+- are ca scop mai multe lucruri decat doar sa vedem metode, ci putem instantia
+obiecte noi si multe altele
+- odata creat obiectul declarat poate extrage rezultatele metodelor clasei
+- method(...args) -> poate primi un nr infinit de param
+- poti face campuri si metode private in publice
